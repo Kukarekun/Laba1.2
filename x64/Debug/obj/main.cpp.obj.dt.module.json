@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "C:\\CodexSkills\\Optics\\x64\\Debug\\obj\\main.obj",
+            "outputs": [
+                "C:\\CodexSkills\\Optics\\x64\\Debug\\obj\\main.cpp.obj.dt.module.json",
+                "C:\\CodexSkills\\Optics\\x64\\Debug\\obj\\main.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
